@@ -1,0 +1,17 @@
+{
+  "name": "app-agendamento-exames",
+  "description": "Protótipo do app Agendê Saúde: agendamento de exames e consultas (demonstração)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "lucide": "^1.91.0"
+  },
+  "type": "module",
+  "private": true
+}

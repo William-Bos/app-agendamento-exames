@@ -1,0 +1,2 @@
+{ "name": "Agendê Saúde", "short_name": "Agendê", "start_url": "/", "display": "standalone", "background_color": "#f5f4f0", "theme_color": "#0b7a63", "lang": "pt-BR",
+  "icons": [{ "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }
