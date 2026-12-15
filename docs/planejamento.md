@@ -23,3 +23,5 @@ Objetivo da demo: o cliente abrir o link no celular e sentir o app pronto em 1 m
 
 ## Mudanças
 - 14/12/2026: primeira versão (início, busca, ficha, clínica, agendar, Pix, agenda, avaliar, Lia) + prints em `docs/prints`.
+
+- 15/12/2026: README virou vitrine para clientes; a parte técnica (comandos, variáveis, estrutura, deploy) foi para `docs/TECNICO.md`.
